@@ -59,6 +59,6 @@ Project Name 填写之前想好的 Vercel 项目名称。
 
 打开 [https://gitstars-cfour-hi.vercel.app](https://gitstars-cfour-hi.vercel.app)
 
-Enjoy～
-
 <img width="1552" alt="Pasted Graphic 22" src="https://github.com/cfour-hi/gitstars/assets/8335856/e015b9cb-08f5-4594-8c2f-ffc61ad50409">
+
+Enjoy～ 🍻
