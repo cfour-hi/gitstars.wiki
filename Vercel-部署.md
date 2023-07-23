@@ -11,7 +11,7 @@
 点击 Register a new application 按钮创建 App。
 
 ![Register a new OAuth application](https://github.com/cfour-hi/gitstars/assets/8335856/64f37cca-6055-4d67-8a81-84159d1a9f8a)
-￼
+
 先想好 Vercel 项目名称，上图的项目名称是 gitstars-cfour-hi，最终 Vercel Project 访问地址就是 https://gitstars-cfour-hi.vercel.app/。
 
 在 Homepage URL 和 Authorization callback URL 填写访问地址。 
@@ -26,7 +26,7 @@ App 设置页会显示 Client ID，后续会添加到 Vercel Project 环境变�
 
 ![Qitstars](https://github.com/cfour-hi/gitstars/assets/8335856/64a87538-8754-4063-bf94-d17296afb370)
 
-注意，这个密钥只会展示这一次，所以请务必保存好。
+注意，密钥只会展示一次，所以请务必保存好。
 
 同样，密钥后续也会添加到 Vercel Project 环境变量。
 
@@ -56,6 +56,8 @@ Project Name 填写之前想好的 Vercel 项目名称。
 点击右上角 Continue to Dashboard 按钮进入 Vercel Project 详情页。
 
 <img width="632" alt="gitstars-cfour-hi" src="https://github.com/cfour-hi/gitstars/assets/8335856/f659cf91-eeaa-4c11-9661-69c08e37f386">
+
+打开 [https://gitstars-cfour-hi.vercel.app](https://gitstars-cfour-hi.vercel.app)
 
 Enjoy～
 
