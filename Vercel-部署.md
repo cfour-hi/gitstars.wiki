@@ -12,7 +12,7 @@
 
 ![Register a new OAuth application](https://github.com/cfour-hi/gitstars/assets/8335856/64f37cca-6055-4d67-8a81-84159d1a9f8a)
 
-先想好 Vercel 项目名称，上图的项目名称是 gitstars-cfour-hi，最终 Vercel Project 访问地址就是 https://gitstars-cfour-hi.vercel.app/。
+先想好 Vercel 项目名称，上图的项目名称是 gitstars-cfour-hi，最终 Vercel Project 访问地址就是 [https://gitstars-cfour-hi.vercel.app](https://gitstars-cfour-hi.vercel.app)。
 
 在 Homepage URL 和 Authorization callback URL 填写访问地址。 
 
